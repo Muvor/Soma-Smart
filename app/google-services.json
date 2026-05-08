@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871749678909",
+    "project_id": "soma-smart-8a6f7",
+    "storage_bucket": "soma-smart-8a6f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871749678909:android:d640cb4df29efd2140b754",
+        "android_client_info": {
+          "package_name": "com.trevor.somasmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAg2MC3Oc9I25YrKwvQRJd0lnhDaK4TrYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
